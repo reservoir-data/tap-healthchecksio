@@ -9,7 +9,7 @@
             "type": "debugpy",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "program": "tap_healthchecksio",
+            "program": "src/tap_healthchecksio",
             "justMyCode": false,
             "args": [
                 "--config",
