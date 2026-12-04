@@ -129,14 +129,14 @@ env_list = [
 ]
 [tool.tox.env.dependencies]
 dependency_groups = [ "dev" ]
-commands = [ [ "deptry", "." ] ]
+commands = [ [ "deptry", "src" ] ]
 [tool.tox.env.typing]
 dependency_groups = [ "testing", "typing" ]
 commands = [
   [
     "mypy",
     { replace = "posargs", default = [
-      "tap_healthchecksio",
+      "src",
       "tests",
     ], extend = true },
   ],
@@ -144,7 +144,7 @@ commands = [
     "ty",
     "check",
     { replace = "posargs", default = [
-      "tap_healthchecksio",
+      "src",
       "tests",
     ], extend = true },
   ],
